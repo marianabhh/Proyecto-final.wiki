@@ -1,17 +1,15 @@
 # Funcionalidad
--Manejo de la cola de procesos recibidos por el FIFO
+-Manejo sencillo colas de procesos recibidos por el FIFO dentro del kernel
+
+-Manejar y almacenar datos temporalmente a traves del buffer de manera eficiente del kernel.
 
 
--Permite manejar datos a traves de buffers de manera eficiente y segura dentro del kernel.
-
-# Funciones relevantes
-DEFINE_KFIFO(nombre, tipo, tamaño): define e inicializa una cola FIFO estática.
-
-kfifo_put(&fifo, &valor): agrega un elemento a la cola.
-
-kfifo_get(&fifo, &valor): obtiene un elemento de la cola.
-
-kfifo_is_empty(&fifo), kfifo_is_full(&fifo), etc.
+# Documentación
+[Manual bliblioteca kfifo](https://docs.kernel.org/driver-api/surface_aggregator/internal-api.html?utm_source=chatgpt.com)
 
 # Su importancia
 Facilita la implementación de un sistema FIFO dentro del kernel de manera rápida y segura .
+
+Mejora el rendimiento al manejar internamente los cálculos de índices de manera óptima.
+
+Convierte la gestión compleja del buffer en una implementacion limpia y segura, haciendo que la comunicación usuario-kernel sea más robusta y eficiente.
