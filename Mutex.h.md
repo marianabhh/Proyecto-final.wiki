@@ -11,7 +11,8 @@ En este proyecto, donde varias operaciones (como read() y write()) pueden accede
 * Permite evitar comportamiento inesperado, incluyendo pérdida de datos o bloqueos.
 
 ## Documentacion externa
-
+[Manual y descripciones](https://docs.kernel.org/locking/mutex-design.html)
+[Relacion entre mutexes y bloqueo del kernel](https://docs.kernel.org/locking/locktypes.html)
 
 
 
