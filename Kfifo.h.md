@@ -4,7 +4,7 @@
 
 -Permite manejar datos a traves de buffers de manera eficiente y segura dentro del kernel.
 
-#  ¿Qué funciones o macros usamos?
+#  ¿Funciones relevantes?
 DEFINE_KFIFO(nombre, tipo, tamaño): define e inicializa una cola FIFO estática.
 
 kfifo_put(&fifo, &valor): agrega un elemento a la cola.
