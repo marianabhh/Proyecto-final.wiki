@@ -10,3 +10,4 @@ mutex_unlock(&mutex): libera el mutex.
 
 #  ¿Por qué es importante?
 Cuando múltiples procesos llaman a read() o write() al mismo tiempo, el mutex garantiza que el acceso a la FIFO sea atómico y sin condiciones de carrera.
+
