@@ -4,7 +4,7 @@
 -Manejar y almacenar datos temporalmente a traves del buffer de manera eficiente del kernel.
 
 
-# Documentación
+
 [Manual bliblioteca kfifo](https://docs.kernel.org/driver-api/surface_aggregator/internal-api.html?utm_source=chatgpt.com)
 
 # Su importancia
