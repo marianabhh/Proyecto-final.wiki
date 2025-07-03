@@ -13,5 +13,5 @@
 
 ## Documentación externa
 
-[Manual bliblioteca kfifo](https://docs.kernel.org/driver-api/surface_aggregator/internal-api.html)
+* [Manual bliblioteca kfifo](https://docs.kernel.org/driver-api/surface_aggregator/internal-api.html)
 
