@@ -13,4 +13,4 @@
 
 
 ## Documentación externa
-[Código fuente](https://android.googlesource.com/kernel/common/+/refs/heads/mirror-pa-android12-5.10-staging/include/linux/uaccess.h)
+* [Código fuente](https://android.googlesource.com/kernel/common/+/refs/heads/mirror-pa-android12-5.10-staging/include/linux/uaccess.h)
