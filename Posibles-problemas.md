@@ -5,4 +5,9 @@ Si este error aparece cercano a la linea 122, puede deberse a la version actual 
 Elimina el apartado de `THIS_MODULE,`
 
 
-
+## Error al compilar test_device.sh por no encontrar el archivo
+Este error se presenta debido a saltos de linea de Windows (CRLF) en vez de los de LINUX (LF). Para ello ejecutar de forma consecutiva los siguientes comandos:
+* `dos2unix test_device.sh `
+* `sudo apt-get install dos2unix`
+* `#!/bin/bash`
+Y luego proceder a compilar el archivo .sh de forma normal.
