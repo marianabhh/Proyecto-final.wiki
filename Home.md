@@ -1,4 +1,9 @@
 # Bienvenido a la Wiki del proyecto FIFO
+Los sistemas FIFO se encuentras en multiples aplicaciones:
+* [Colas de procesos o tareas](https://www.ibm.com/docs/en/zos/2.4.0?topic=ispf-managing-print-queues)
+* [Sistemas de streaming y multimedia](https://www.lenovo.com/nz/en/glossary/fifo/)
+* [Sistemas Operativos](https://www.geeksforgeeks.org/dsa/applications-of-queue-data-structure/)
+
 Aqui podras encontrar informacion extra sobre las bibliotecas implementadas y algunas curiosidades extras.
 
 ***
